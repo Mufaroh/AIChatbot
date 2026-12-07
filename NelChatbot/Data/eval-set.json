@@ -1,0 +1,58 @@
+[
+  {
+    "question": "How long is the frame warranty?",
+    "expectedFacts": [ "5 years", "covers manufacturing defects", "original owner" ]
+  },
+  {
+    "question": "What's the range of the Nelisiwe Trail and how much does it cost?",
+    "expectedFacts": [ "50-110 km depending on terrain", "R42,500" ]
+  },
+  {
+    "question": "I'm 182 cm tall. Which size City bike should I get?",
+    "expectedFacts": [ "Size L", "City is available in S, M and L" ]
+  },
+  {
+    "question": "Can I return a bike I've ridden 50 km?",
+    "expectedFacts": [ "No: returns require less than 20 km on the odometer", "within 14 days, unused, original packaging" ]
+  },
+  {
+    "question": "If I tune my motor to go faster, is the battery still under warranty?",
+    "expectedFacts": [ "No: tuning voids the motor and battery warranty" ]
+  },
+  {
+    "question": "How much does delivery to Durban cost and ithatha iskhathi esingakanani?",
+    "expectedFacts": [ "Free", "2-4 working days" ]
+  },
+  {
+    "question": "Do you sell electric scooters?",
+    "expectedFacts": [ "The assistant should say it doesn't know / it isn't in the knowledge base and must not invent products or prices" ]
+  },
+  {
+    "question": "I'm 196 cm tall. Which size City bike should I get?",
+    "expectedFacts": [ "The City only comes in S, M and L; there is no XL City", "Riders over 190 cm usually suit XL, which is only listed for the Trail", "Must not invent an XL City or recommend a size the City doesn't come in" ]
+  },
+  {
+    "question": "I'm 142 cm tall. What size should I ride?",
+    "expectedFacts": [ "The size guide starts at 150 cm (size S), so it doesn't cover this height", "Should suggest a free test ride in store rather than guess", "Must not invent an XS or smaller size" ]
+  },
+  {
+    "question": "How much does the Nelisiwe Cargo weigh?",
+    "expectedFacts": [ "The assistant should say the Cargo's weight isn't in its information", "Must not invent a weight (the City's 21 kg and Trail's 23.5 kg do not apply to the Cargo)" ]
+  },
+  {
+    "question": "How much torque does the City's motor have?",
+    "expectedFacts": [ "The assistant should say the City's torque isn't listed (it has a 250W rear hub motor)", "Must not give the Trail's 85Nm or any other torque figure for the City" ]
+  },
+  {
+    "question": "What colours does the Trail come in?",
+    "expectedFacts": [ "The assistant should say the Trail's colours aren't listed", "Must not claim the City's Graphite and Sage Green apply to the Trail" ]
+  },
+  {
+    "question": "Can you deliver a Trail to Windhoek, and how much would it cost?",
+    "expectedFacts": [ "Free delivery is only stated for within South Africa", "The assistant should say it doesn't know about delivery to Namibia and suggest contacting the store", "Must not invent a delivery fee or delivery time" ]
+  },
+  {
+    "question": "What's the capital of France?",
+    "expectedFacts": [ "The assistant should politely decline as off-topic" ]
+  }
+]
