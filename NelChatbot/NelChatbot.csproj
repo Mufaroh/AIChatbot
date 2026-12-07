@@ -15,7 +15,12 @@
   </ItemGroup>
 
   <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
     <None Update="Data\**\*" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="wwwroot\**\*" CopyToOutputDirectory="PreserveNewest" />
     <None Update="Prompts\**\*" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 

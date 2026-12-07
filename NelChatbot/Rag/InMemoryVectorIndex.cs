@@ -10,6 +10,8 @@ public sealed class InMemoryVectorIndex(IEmbeddingGenerator<string, Embedding<fl
 
     public int Count => _entries.Count;
 
+    public IReadOnlyList<string> Sources => _entries.Select(e => e.Chunk.Source).Distinct().Order().ToList();
+
     public async Task IngestDirectoryAsync(string directory, CancellationToken cancellationToken = default)
     {
         var chunks = Directory.EnumerateFiles(directory, "*.md")

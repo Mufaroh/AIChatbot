@@ -8,6 +8,7 @@ using NelChatbot.Evaluation;
 using NelChatbot.Filters;
 using NelChatbot.Plugins;
 using NelChatbot.Rag;
+using NelChatbot.Web;
 
 Console.OutputEncoding = Encoding.UTF8;
 
@@ -52,7 +53,15 @@ if (args.Contains("--eval"))
 }
 
 kernel.FunctionInvocationFilters.Add(new FunctionCallLoggingFilter());
-await RunChatAsync();
+
+// The browser UI is the default; "--console" keeps the original terminal chat.
+if (args.Contains("--console"))
+{
+    await RunChatAsync();
+    return 0;
+}
+
+await WebChatHost.RunAsync(args, kernel, settings, systemPrompt, index);
 return 0;
 
 async Task RunChatAsync()
